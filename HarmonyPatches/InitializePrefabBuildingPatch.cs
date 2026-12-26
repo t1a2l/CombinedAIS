@@ -94,6 +94,38 @@ namespace CombinedAIS.HarmonyPatches
             "MP22_hotel-castle"
         ];
 
+        private static readonly string[] HolidayGetawaysNames = [
+            "MP30_UniqueBuilding01",
+            "MP30_UniqueBuilding02",
+            "MP30_UniqueBuilding03",
+            "MP30_UniqueBuilding04",
+            "MP30_UniqueBuilding05",
+            "MP30_UniqueBuilding06",
+            "MP30_UniqueBuilding07",
+            "MP30_UniqueBuilding08",
+            "MP30_UniqueBuilding09",
+            "MP30_UniqueBuilding10",
+            "MP30_UniqueBuilding11",
+            "MP30_UniqueBuilding12",
+            "MP30_UniqueBuilding13",
+            "MP30_UniqueBuilding15",
+            "MP30_UniqueBuilding16",
+            "MP30_UniqueBuilding17",
+            "MP30_UniqueBuilding18",
+            "MP30_UniqueBuilding19",
+            "MP30_UniqueBuilding20",
+            "MP30_UniqueBuilding21",
+            "MP30_UniqueBuilding22",
+            "MP30_UniqueBuilding23",
+            "MP30_UniqueBuilding24",
+            "MP30_UniqueBuilding25",
+            "MP30_UniqueBuilding26",
+            "MP30_UniqueBuilding27",
+            "MP30_UniqueBuilding28",
+            "MP30_UniqueBuilding29",
+            "MP30_UniqueBuilding30"
+        ];
+
         public static void Prefix(BuildingInfo __instance)
         {
             try
@@ -321,7 +353,7 @@ namespace CombinedAIS.HarmonyPatches
                                 hotelAI.m_maxRoomCost = 80;
                                 hotelAI.m_maxNewGuestsPerDay = 5;
                                 hotelAI.m_rooms = 10;
-                                hotelAI.m_stars = HotelAI.HotelStars.One;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
                                 hotelAI.m_shoppingAttractiveness = 0;
                                 hotelAI.m_sightseeingAttractiveness = 25;
                                 hotelAI.m_natureAttractiveness = 75;
@@ -690,7 +722,7 @@ namespace CombinedAIS.HarmonyPatches
                                 hotelAI.m_maxRoomCost = 80;
                                 hotelAI.m_maxNewGuestsPerDay = 15;
                                 hotelAI.m_rooms = 150;
-                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_stars = HotelAI.HotelStars.Five;
                                 hotelAI.m_shoppingAttractiveness = 50;
                                 hotelAI.m_sightseeingAttractiveness = 15;
                                 hotelAI.m_natureAttractiveness = 0;
@@ -809,18 +841,6 @@ namespace CombinedAIS.HarmonyPatches
                                 hotelAI.m_maxRoomCost = 45;
                                 hotelAI.m_maxNewGuestsPerDay = 5;
                                 hotelAI.m_rooms = 20;
-                                hotelAI.m_stars = HotelAI.HotelStars.Two;
-                                hotelAI.m_shoppingAttractiveness = 10;
-                                hotelAI.m_sightseeingAttractiveness = 45;
-                                hotelAI.m_natureAttractiveness = 45;
-                                hotelAI.m_businessAttractiveness = 0;
-                            }
-                            else if (__instance.name.Contains("MP22_spruce-lodge"))
-                            {
-                                hotelAI.m_minRoomCost = 45;
-                                hotelAI.m_maxRoomCost = 55;
-                                hotelAI.m_maxNewGuestsPerDay = 5;
-                                hotelAI.m_rooms = 48;
                                 hotelAI.m_stars = HotelAI.HotelStars.Two;
                                 hotelAI.m_shoppingAttractiveness = 10;
                                 hotelAI.m_sightseeingAttractiveness = 45;
@@ -996,6 +1016,42 @@ namespace CombinedAIS.HarmonyPatches
                                 hotelAI.m_natureAttractiveness = 45;
                                 hotelAI.m_businessAttractiveness = 0;
                             }
+                            else if (__instance.name.Contains("MP22_spruce-lodge"))
+                            {
+                                hotelAI.m_minRoomCost = 45;
+                                hotelAI.m_maxRoomCost = 55;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 48;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 45;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP22_ria-lodge"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 20;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 45;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP22_snow-lodge"))
+                            {
+                                hotelAI.m_minRoomCost = 35;
+                                hotelAI.m_maxRoomCost = 55;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 18;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 45;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
                             //----------------------------------- four star hotels --------------------------------------------
                             else if (__instance.name.Contains("MP22_hotel-ice-hill"))
                             {
@@ -1033,36 +1089,12 @@ namespace CombinedAIS.HarmonyPatches
                                 hotelAI.m_natureAttractiveness = 45;
                                 hotelAI.m_businessAttractiveness = 0;
                             }
-                            else if (__instance.name.Contains("MP22_ria-lodge"))
-                            {
-                                hotelAI.m_minRoomCost = 30;
-                                hotelAI.m_maxRoomCost = 50;
-                                hotelAI.m_maxNewGuestsPerDay = 5;
-                                hotelAI.m_rooms = 20;
-                                hotelAI.m_stars = HotelAI.HotelStars.Four;
-                                hotelAI.m_shoppingAttractiveness = 10;
-                                hotelAI.m_sightseeingAttractiveness = 45;
-                                hotelAI.m_natureAttractiveness = 45;
-                                hotelAI.m_businessAttractiveness = 0;
-                            }
                             else if (__instance.name.Contains("MP22_hotel-la-ela"))
                             {
                                 hotelAI.m_minRoomCost = 40;
                                 hotelAI.m_maxRoomCost = 60;
                                 hotelAI.m_maxNewGuestsPerDay = 5;
                                 hotelAI.m_rooms = 20;
-                                hotelAI.m_stars = HotelAI.HotelStars.Four;
-                                hotelAI.m_shoppingAttractiveness = 10;
-                                hotelAI.m_sightseeingAttractiveness = 45;
-                                hotelAI.m_natureAttractiveness = 45;
-                                hotelAI.m_businessAttractiveness = 0;
-                            }
-                            else if (__instance.name.Contains("MP22_snow-lodge"))
-                            {
-                                hotelAI.m_minRoomCost = 35;
-                                hotelAI.m_maxRoomCost = 55;
-                                hotelAI.m_maxNewGuestsPerDay = 5;
-                                hotelAI.m_rooms = 18;
                                 hotelAI.m_stars = HotelAI.HotelStars.Four;
                                 hotelAI.m_shoppingAttractiveness = 10;
                                 hotelAI.m_sightseeingAttractiveness = 45;
@@ -1107,6 +1139,409 @@ namespace CombinedAIS.HarmonyPatches
                                 hotelAI.m_businessAttractiveness = 0;
                             }
                             hotelAI.m_maintenanceCost = CalculateMaintenanceUnits(hotelAI.m_rooms, hotelAI.m_minRoomCost);
+                        }
+                    }
+
+
+                    if (Utils.Settings.ConvertHolidayGetawaysHotelsToHotelsDLC == true && HolidayGetawaysNames.Any(s => __instance.name.Equals(s)))
+                    {
+                        Object.DestroyImmediate(oldAI);
+                        var newAI = (PrefabAI)__instance.gameObject.AddComponent<HotelAI>();
+                        PrefabUtil.TryCopyAttributes(oldAI, newAI, false);
+
+                        var uICategory = (string)typeof(PrefabInfo).GetField("m_UICategory", BindingFlags.Instance | BindingFlags.NonPublic).GetValue(__instance);
+
+                        var hotelItemClass = ItemClassCollection.FindClass("Hotel");
+                        if (hotelItemClass != null)
+                        {
+                            __instance.m_class = hotelItemClass;
+                        }
+
+                        typeof(PrefabInfo).GetField("m_UICategory", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(__instance, uICategory);
+
+                        if (newAI is HotelAI hotelAI)
+                        {
+                            //----------------------------------- three star hotels --------------------------------------------
+                            if (__instance.name.Contains("MP30_UniqueBuilding27"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 15;
+                                hotelAI.m_rooms = 80;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding08"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 15;
+                                hotelAI.m_rooms = 90;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding28"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 58;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 40;
+                                hotelAI.m_natureAttractiveness = 50;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding29"))
+                            {
+                                hotelAI.m_minRoomCost = 50;
+                                hotelAI.m_maxRoomCost = 70;
+                                hotelAI.m_maxNewGuestsPerDay = 3;
+                                hotelAI.m_rooms = 12;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 5;
+                                hotelAI.m_sightseeingAttractiveness = 30;
+                                hotelAI.m_natureAttractiveness = 65;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding03"))
+                            {
+                                hotelAI.m_minRoomCost = 25;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 50;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 40;
+                                hotelAI.m_natureAttractiveness = 50;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding21"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 86;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding13"))
+                            {
+                                hotelAI.m_minRoomCost = 60;
+                                hotelAI.m_maxRoomCost = 80;
+                                hotelAI.m_maxNewGuestsPerDay = 3;
+                                hotelAI.m_rooms = 13;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 40;
+                                hotelAI.m_natureAttractiveness = 50;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding26"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 160;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }   
+                            else if (__instance.name.Contains("MP30_UniqueBuilding22"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 244;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding09"))
+                            {
+                                hotelAI.m_minRoomCost = 50;
+                                hotelAI.m_maxRoomCost = 70;
+                                hotelAI.m_maxNewGuestsPerDay = 3;
+                                hotelAI.m_rooms = 18;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 5;
+                                hotelAI.m_sightseeingAttractiveness = 30;
+                                hotelAI.m_natureAttractiveness = 65;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding01"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 52;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 40;
+                                hotelAI.m_natureAttractiveness = 50;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding05"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 70;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 20;
+                                hotelAI.m_sightseeingAttractiveness = 55;
+                                hotelAI.m_natureAttractiveness = 25;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding11"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 36;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 20;
+                                hotelAI.m_sightseeingAttractiveness = 55;
+                                hotelAI.m_natureAttractiveness = 25;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding12"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 96;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 20;
+                                hotelAI.m_sightseeingAttractiveness = 55;
+                                hotelAI.m_natureAttractiveness = 25;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding15"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 128;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 20;
+                                hotelAI.m_sightseeingAttractiveness = 55;
+                                hotelAI.m_natureAttractiveness = 25;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding17"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 124;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding18"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 108;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 20;
+                                hotelAI.m_sightseeingAttractiveness = 55;
+                                hotelAI.m_natureAttractiveness = 25;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding10"))
+                            {
+                                hotelAI.m_minRoomCost = 30;
+                                hotelAI.m_maxRoomCost = 50;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 222;
+                                hotelAI.m_stars = HotelAI.HotelStars.Three;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            //----------------------------------- four star hotels --------------------------------------------
+                            else if (__instance.name.Contains("MP30_UniqueBuilding19"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 188;
+                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_shoppingAttractiveness = 10;
+                                hotelAI.m_sightseeingAttractiveness = 40;
+                                hotelAI.m_natureAttractiveness = 50;
+                                hotelAI.m_businessAttractiveness = 0;
+                            } 
+                            else if (__instance.name.Contains("MP30_UniqueBuilding04"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 15;
+                                hotelAI.m_rooms = 268;
+                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding06"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 15;
+                                hotelAI.m_rooms = 238;
+                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding07"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 15;
+                                hotelAI.m_rooms = 286;
+                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding25"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 190;
+                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding30"))
+                            {
+                                hotelAI.m_minRoomCost = 40;
+                                hotelAI.m_maxRoomCost = 60;
+                                hotelAI.m_maxNewGuestsPerDay = 10;
+                                hotelAI.m_rooms = 224;
+                                hotelAI.m_stars = HotelAI.HotelStars.Four;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            //----------------------------------- five star hotels --------------------------------------------
+                            else if (__instance.name.Contains("MP30_UniqueBuilding02"))
+                            {
+                                hotelAI.m_minRoomCost = 70;
+                                hotelAI.m_maxRoomCost = 90;
+                                hotelAI.m_maxNewGuestsPerDay = 5;
+                                hotelAI.m_rooms = 54;
+                                hotelAI.m_stars = HotelAI.HotelStars.Five;
+                                hotelAI.m_shoppingAttractiveness = 5;
+                                hotelAI.m_sightseeingAttractiveness = 30;
+                                hotelAI.m_natureAttractiveness = 65;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding16"))
+                            {
+                                hotelAI.m_minRoomCost = 60;
+                                hotelAI.m_maxRoomCost = 80;
+                                hotelAI.m_maxNewGuestsPerDay = 15;
+                                hotelAI.m_rooms = 284;
+                                hotelAI.m_stars = HotelAI.HotelStars.Five;
+                                hotelAI.m_shoppingAttractiveness = 25;
+                                hotelAI.m_sightseeingAttractiveness = 45;
+                                hotelAI.m_natureAttractiveness = 30;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding23"))
+                            {
+                                hotelAI.m_minRoomCost = 70;
+                                hotelAI.m_maxRoomCost = 90;
+                                hotelAI.m_maxNewGuestsPerDay = 2;
+                                hotelAI.m_rooms = 7;
+                                hotelAI.m_stars = HotelAI.HotelStars.Five;
+                                hotelAI.m_shoppingAttractiveness = 5;
+                                hotelAI.m_sightseeingAttractiveness = 30;
+                                hotelAI.m_natureAttractiveness = 65;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding24"))
+                            {
+                                hotelAI.m_minRoomCost = 70;
+                                hotelAI.m_maxRoomCost = 90;
+                                hotelAI.m_maxNewGuestsPerDay = 2;
+                                hotelAI.m_rooms = 16;
+                                hotelAI.m_stars = HotelAI.HotelStars.Five;
+                                hotelAI.m_shoppingAttractiveness = 5;
+                                hotelAI.m_sightseeingAttractiveness = 30;
+                                hotelAI.m_natureAttractiveness = 65;
+                                hotelAI.m_businessAttractiveness = 0;
+                            }
+                            else if (__instance.name.Contains("MP30_UniqueBuilding20"))
+                            {
+                                hotelAI.m_minRoomCost = 70;
+                                hotelAI.m_maxRoomCost = 80;
+                                hotelAI.m_maxNewGuestsPerDay = 20;
+                                hotelAI.m_rooms = 772;
+                                hotelAI.m_stars = HotelAI.HotelStars.Five;
+                                hotelAI.m_shoppingAttractiveness = 40;
+                                hotelAI.m_sightseeingAttractiveness = 30;
+                                hotelAI.m_natureAttractiveness = 0;
+                                hotelAI.m_businessAttractiveness = 30;
+                                hotelAI.m_supportEvents = EventManager.EventType.HotelAdvertisement;
+                                hotelAI.m_supportGroups = (EventManager.EventGroup)448;
+                            }
+                            hotelAI.m_maintenanceCost = CalculateMaintenanceUnits(hotelAI.m_rooms, hotelAI.m_minRoomCost);
+                        }
+                    }
+                }
+
+                // Crystal Atoll Escape has no guest rooms, it is a spa like the sauna, the gym and the swimming pools of the game
+                if (__instance.m_class.m_service == ItemClass.Service.Monument && oldAI is not SaunaAI && __instance.name.Equals("MP30_UniqueBuilding14"))
+                {
+                    var saunaItemClass = FindSaunaClass();
+                    if (Utils.Settings.ConvertCrystalAtollEscapeToSpa == true && saunaItemClass != null)
+                    {
+                        Object.DestroyImmediate(oldAI);
+                        var newAI = (PrefabAI)__instance.gameObject.AddComponent<SaunaAI>();
+                        PrefabUtil.TryCopyAttributes(oldAI, newAI, false);
+
+                        __instance.m_class = saunaItemClass;
+
+                        // The build menus only show the buildings of their own service
+                        typeof(PrefabInfo).GetField("m_UICategory", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(__instance, "HealthcareDefault");
+
+                        // The sauna of the game has 60 visitors, 200 health and a radius of 500
+                        if (newAI is SaunaAI saunaAI)
+                        {
+                            saunaAI.m_visitPlaceCount0 = 40;
+                            saunaAI.m_visitPlaceCount1 = 40;
+                            saunaAI.m_visitPlaceCount2 = 40;
+                            saunaAI.m_healthCareAccumulation = 250;
+                            saunaAI.m_healthCareRadius = 600f;
                         }
                     }
                 }
@@ -1240,7 +1675,7 @@ namespace CombinedAIS.HarmonyPatches
                     }
                     else if (buildingInfo != null && buildingInfo.GetAI() is HotelAI hotelAI && hotelAI.m_stars == HotelAI.HotelStars.Five)
                     {
-                        if (buildingInfo.name.Contains("LuxuryHotel"))
+                        if (buildingInfo.name.Contains("LuxuryHotel") || buildingInfo.name.Contains("MP30_UniqueBuilding20"))
                         {
                             hotelAI.m_eventInfos = [];
                             int num = PrefabCollection<EventInfo>.LoadedCount();
@@ -1258,6 +1693,12 @@ namespace CombinedAIS.HarmonyPatches
                 _initialized = true;
             }
         }
+
+        // The game keeps its saunas in the third level of the health care service
+        private static ItemClass FindSaunaClass()
+            => Object.FindObjectsOfType<ItemClassCollection>()
+                .SelectMany(collection => collection.m_classes)
+                .FirstOrDefault(itemClass => itemClass.m_service == ItemClass.Service.HealthCare && itemClass.m_level == ItemClass.Level.Level3);
 
         public static int CalculateMaintenanceUnits(int numRooms, int minRoomPrice)
         {

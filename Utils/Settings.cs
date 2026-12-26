@@ -21,6 +21,8 @@ namespace CombinedAIS.Utils
         public static SavedBool ConvertSeaSideResortsToHotelsDLC = new("ConvertSeaSideResortsToHotelsDLC", settingsFileName, false, true);
         public static SavedBool ConvertAfricaInMiniatureHotelsToHotelsDLC = new("ConvertAfricaInMiniatureHotelsToHotelsDLC", settingsFileName, false, true);
         public static SavedBool ConvertMountainVillageHotelsToHotelsDLC = new("ConvertMountainVillageHotelsToHotelsDLC", settingsFileName, false, true);
+        public static SavedBool ConvertHolidayGetawaysHotelsToHotelsDLC = new("ConvertHolidayGetawaysHotelsToHotelsDLC", settingsFileName, false, true);
+        public static SavedBool ConvertCrystalAtollEscapeToSpa = new("ConvertCrystalAtollEscapeToSpa", settingsFileName, false, true);
 
         public static SavedBool ConvertInternationalTradeBuildingToInternationalTradeOfficeBuildingAI = new("ConvertInternationalTradeBuildingToInternationalTradeOfficeBuildingAI", settingsFileName, false, true);
         public static SavedBool ConvertWorkshopUniversityHospitalsToUniversityHospitalAI = new("ConvertWorkshopUniversityHospitalsToUniversityHospitalAI", settingsFileName, false, true);

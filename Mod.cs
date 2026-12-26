@@ -115,6 +115,16 @@ namespace CombinedAIS
                 Utils.Settings.ConvertMountainVillageHotelsToHotelsDLC.value = b;
             });
 
+            ContentCreatorPacksHotels.AddCheckbox("Convert Holiday Getaways Hotels To The Hotels DLC", Utils.Settings.ConvertHolidayGetawaysHotelsToHotelsDLC.value, (b) =>
+            {
+                Utils.Settings.ConvertHolidayGetawaysHotelsToHotelsDLC.value = b;
+            });
+
+            ContentCreatorPacksHotels.AddCheckbox("Convert Holiday Getaways Crystal Atoll Escape To A Spa", Utils.Settings.ConvertCrystalAtollEscapeToSpa.value, (b) =>
+            {
+                Utils.Settings.ConvertCrystalAtollEscapeToSpa.value = b;
+            });
+
             UIHelper Finance = helper.AddGroup("Finance") as UIHelper;
 
             Finance.AddCheckbox("Convert Finance DLC Intl Trade Building to a Combined Trade and Office", Utils.Settings.ConvertInternationalTradeBuildingToInternationalTradeOfficeBuildingAI.value, (b) =>
