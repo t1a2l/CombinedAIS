@@ -47,6 +47,12 @@ namespace CombinedAIS
             }
         }
 
+        public override void OnLevelUnloading()
+        {
+            base.OnLevelUnloading();
+            HotelUnitsUtil.ClearCrowdedHotels();
+        }
+
         /// <summary>
         /// mod's settings
         /// </summary>

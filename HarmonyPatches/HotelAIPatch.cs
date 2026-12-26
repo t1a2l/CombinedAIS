@@ -1,5 +1,6 @@
 ﻿using ColossalFramework;
 using ColossalFramework.Math;
+using CombinedAIS.Utils;
 using HarmonyLib;
 using UnityEngine;
 
@@ -12,40 +13,20 @@ namespace CombinedAIS.HarmonyPatches
         [HarmonyPostfix]
         public static void CreateBuilding(ushort buildingID, ref Building data)
         {
-            if (data.Info.name.Contains("City Hotel") && data.Info.m_buildingAI is HotelAI hotelAI && Utils.Settings.HotelsDLCRealisticData.value == true)
-            {
-                if ((data.m_flags2 & Building.Flags2.SubmeshVariation1) != 0 || (data.m_flags2 & Building.Flags2.SubmeshVariation3) != 0)
-                {
-                    hotelAI.m_rooms = 60;
-                    hotelAI.m_maintenanceCost = InitializePrefabBuildingPatch.CalculateMaintenanceUnits(hotelAI.m_rooms, hotelAI.m_minRoomCost);
-                }
-                else if ((data.m_flags2 & Building.Flags2.SubmeshVariation2) != 0 || (data.m_flags2 & Building.Flags2.SubmeshVariation4) != 0)
-                {
-                    hotelAI.m_rooms = 108;
-                    hotelAI.m_maintenanceCost = InitializePrefabBuildingPatch.CalculateMaintenanceUnits(hotelAI.m_rooms, hotelAI.m_minRoomCost);
-                }
-            }
+            HotelUnitsUtil.UpdateVariationRooms(ref data);
         }
 
         [HarmonyPatch(typeof(HotelAI), "BuildingLoaded")]
         [HarmonyPostfix]
         public static void BuildingLoaded(ushort buildingID, ref Building data, uint version)
         {
-            if (data.Info.name.Contains("City Hotel") && data.Info.m_buildingAI is HotelAI hotelAI && Utils.Settings.HotelsDLCRealisticData.value == true)
-            {
-                if ((data.m_flags2 & Building.Flags2.SubmeshVariation1) != 0 || (data.m_flags2 & Building.Flags2.SubmeshVariation3) != 0)
-                {
-                    hotelAI.m_rooms = 60;
-                    hotelAI.m_maintenanceCost = InitializePrefabBuildingPatch.CalculateMaintenanceUnits(hotelAI.m_rooms, hotelAI.m_minRoomCost);
-                }
-                else if ((data.m_flags2 & Building.Flags2.SubmeshVariation2) != 0 || (data.m_flags2 & Building.Flags2.SubmeshVariation4) != 0)
-                {
-                    hotelAI.m_rooms = 108;
-                    hotelAI.m_maintenanceCost = InitializePrefabBuildingPatch.CalculateMaintenanceUnits(hotelAI.m_rooms, hotelAI.m_minRoomCost);
-                }
-            }
+            HotelUnitsUtil.UpdateVariationRooms(ref data);
         }
 
+        // The upkeep depends on the rooms, and all the city hotels share one AI
+        [HarmonyPatch(typeof(HotelAI), "GetExpenses")]
+        [HarmonyPrefix]
+        public static void GetExpenses(ref Building buildingData) => HotelUnitsUtil.UpdateVariationRooms(ref buildingData);
 
         [HarmonyPatch(typeof(HotelAI), "GetBaseColor")]
         [HarmonyPrefix]
